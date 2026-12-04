@@ -1,0 +1,30 @@
+INPUT C54/data/C54_good8_classes_shard0.py sha256 130c562e99c2a1b27102ff5964cef9b96ec37ed21ac329b1c727b8396dfa8905
+INPUT C54/data/C54_good8_classes_shard1.py sha256 107517321d90e417f9f312ba93918f78ac04db9f2e8a95e90e666a9e0f760771
+INPUT C54/data/C54_good8_classes_shard2.py sha256 12a36bc60ccd91060eff833722b513e2d253356534398732466787f6c1bafc66
+INPUT C54/data/C54_good8_classes_shard3.py sha256 9468c6107eff770a764b721d39709a14ee2e3c23fbc4fe51e08986b66962f5b0
+INPUT C54/data/C54_lower_classes.txt sha256 2ea391b78595a71bd8d1075a1705802b8d99e95cd9d94dc35a0de7a75109edab
+ROWS 62301
+SECTION P3 degree=3 supports=4 complements=1836 tests=7344 H5_supports=0 []
+SECTION P4 degree=4 supports=19 complements=636 tests=12084 H5_supports=0 []
+SECTION P5 degree=5 supports=44 complements=192 tests=8448 H5_supports=0 []
+SECTION P6 degree=6 supports=212 complements=48 tests=10176 H5_supports=0 []
+SECTION 3P2 degree=6 supports=1 complements=48 tests=48 H5_supports=0 []
+SECTION P3+P3' degree=6 supports=120 complements=48 tests=5760 H5_supports=3 [(3, 1), (3, 12), (3, 19)]
+SECTION P3+P4 degree=7 supports=684 complements=9 tests=6156 H5_supports=0 []
+SECTION P3+P5 degree=8 supports=1584 complements=1 tests=1584 H5_supports=0 []
+SECTION P4+P4' degree=8 supports=3249 complements=1 tests=3249 H5_supports=0 []
+SECTION P7 degree=7 supports=828 complements=9 tests=7452 H5_supports=1 [(393,)]
+LAYOUT complement_classes_by_degree {0: 1, 1: 9, 2: 48, 3: 192, 4: 636, 5: 1836} same_differences_in_every_support=true
+SHARD 0 tests=895 H5_members=0
+SHARD 1 tests=895 H5_members=0
+SHARD 2 tests=895 H5_members=0
+SHARD 3 tests=894 H5_members=0
+SECTION P8 degree=8 supports=3579 complements=1 tests=3579 H5_supports=0 []
+H5_SUPPORTS degree=3 count=0 []
+H5_SUPPORTS degree=4 count=0 []
+H5_SUPPORTS degree=5 count=0 []
+H5_SUPPORTS degree=6 count=3 [("P3+P3'", (3, 1)), ("P3+P3'", (3, 12)), ("P3+P3'", (3, 19))]
+H5_SUPPORTS degree=7 count=1 [('P7', (393,))]
+H5_SUPPORTS degree=8 count=0 []
+H5_TESTS 153 of 65880
+OCTIC54_H5_SUPPORTS_DONE degree6=3 degree7=1 degree8=0 degree3to5=0 member_tests=153 tests=65880 complete=true

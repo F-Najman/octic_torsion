@@ -1,0 +1,9 @@
+M3N18_P7_GROUPS [ 3, 3, 3, 9, 9, 63, 63, 189, 0 ]
+[ 3, 3, 3, 3, 63, 63, 63 ]
+[ 3, 3, 9, 0 ]
+M3N18_P7_MEMBERSHIP degree 2 points 27 classes in H 0 orders modulo H {* 9^^27 *}
+M3N18_P7_MEMBERSHIP degree 3 points 144 classes in H 0 orders modulo H {* 3^^36, 9^^108 *}
+M3N18_P7_MEMBERSHIP degree 4 points 513 classes in H 0 orders modulo H {* 3^^216, 9^^297 *}
+M3N18_P7_MEMBERSHIP pairs of quadratic points 378 sums in H 0
+Claim: no non-cuspidal closed point of degree 2, 3 or 4 and no sum of two quadratic points has its normalized class in H
+M3N18_P7_MEMBERSHIP_DONE 0.010

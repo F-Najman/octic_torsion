@@ -1,0 +1,4 @@
+group aut4_16 for X1(4,16): 128 transformations (before identification of -1)
+ORBMN X1(4,16) over F_5, degree 3, group aut4_16: 64 closed points, 1 orbits, sizes {* 64 *}
+ORBMN X1(4,16) over F_5, degree 4, group aut4_16: 160 closed points, 4 orbits, sizes {* 16^^2, 64^^2 *}
+ORBITSMN_DONE

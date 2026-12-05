@@ -206,7 +206,7 @@ C65/logs/C65_root_allbad_replay.log	magma -n -b C65/C65_root_allbad_driver.m	C65
 C65/logs/C65_root_allbad_independent.log	python3 C65/verify_C65_genus61.py C65/data/C65_root_allbad_rr_kernels.m C65/data/cusp65_genus61.json	{'level': 65, 'genus': 61, 'image_dimension': 48, 'source_kernels': 11, 'transported_kernels': 110, 'direct_target_checks': 3, 'Tate_cusp_action_match': True, 'admissible_divisors_tested': 83949, 'exceptions': 0, 'first_exceptions': [], 'independent_replay': True}
 C65/logs/C65_completion_certificate.log	python3 C65/certify_C65.py	OCTIC_C65_COMPLETE: all four reduction branches excluded; exact rank121 support; retained and independent replay checks passed.
 
-# ---- C54: Z/54 (Lemma 8.2, Proposition 8.3) ----
+# ---- C54: Z/54 (Proposition 8.2) ----
 C54/logs/winding54_octic.log	magma -n C54/winding54_octic.m	Total time:	^OCTIC54_WINDING_DONE weighted_dimension=52 bad_orders=\[\]
 C54/logs/C54_root_winding.log	magma -n -b C54/winding54_octic.m	OCTIC54_WINDING_DONE weighted_dimension=52 bad_orders=[] finite_image_diamonds=[ 5, 7, 11, 13, 17, 19, 23, 25, 29, 31, 35, 37, 41, 43, 47, 49 ]
 C54/logs/C54_via27_preflight.log	archived: interactive session started as "magma C54_via27_preflight.m" (SetQuitOnError(false)), into which C54_via27_lower_supports.m, C54_degree7_fresh_validate.m and C54_export_class_arithmetic.m were loaded by hand and the quartic splitting count was typed; C54_lower_reproduce.m combines these steps (see README)	Total time:
@@ -226,7 +226,7 @@ C54/logs/C54_lower_reproduce.log	magma -n -b C54/C54_lower_reproduce.m	OCTIC54_Q
 C54/logs/h5_supports_d78.log	python3 C54/h5_supports_d78.py	OCTIC54_H5_SUPPORTS_DONE degree6=3 degree7=1 degree8=0 degree3to5=0 member_tests=153 tests=65880 complete=true	SECTION P7 degree=7 supports=828 complements=9 tests=7452 H5_supports=1 \[\(393,\)\]
 C54/logs/phi2_certificate54.log	magma -n -b C54/phi2_certificate54.m	OCTIC54_PHI2_CERTIFICATE_DONE degree6_supports_j2=true record393_f_degree7_irreducible=true phi2_pairs_in_S_excluded=true positive_controls=3 complete=true	C54_BEZOUT_IDENTITY_VERIFIED 1
 
-# ---- C2x26: Z/2 x Z/26 and Z/52 (Proposition 11.22) ----
+# ---- C2x26: Z/2 x Z/26 and Z/52 (Proposition 11.20) ----
 C2x26/logs/class_2_26_D8.log	magma -n -b C2x26/class_2_26_D8.m	OCTIC_N26_CLASS_DONE tested=239 remaining=0 complete=true	^OCTIC_N26_CLASS_GROUP \[ 2, 14, 70, 1330, 3990, 11970, 0 \]$
 C2x26/logs/check_N26_D8_hash_coverage.log	magma -n -b C2x26/check_N26_D8_hash_coverage.m	N26_D8_HASH_COVERAGE_DONE complete=true
 C2x26/logs/replay_N26_D8.log	python3 C2x26/replay_N26_D8.py	N26_D8_INDEPENDENT_HNF_REPLAY_DONE	"survivors": 0,
@@ -481,7 +481,7 @@ C10x10/logs/diagonal_full10_D2_root.log	magma -n -b C10x10/diagonal_full10_D2_ro
 C10x10/logs/replay_full10_D2_root.log	python3 C10x10/replay_full10_D2_root.py	FULL10_D2_ROOT_INDEPENDENT_HNF_REPLAY_DONE	"matches": 0
 C10x10/logs/count_full10_points_root.log	magma -n -b C10x10/count_full10_points_root.m	FULL10_INDEPENDENT_MODULI_COUNTS_DONE
 
-# ---- C5x25: Z/5 x Z/25 (Lemma 10.10, Proposition 10.11) ----
+# ---- C5x25: Z/5 x Z/25 (Proposition 10.10) ----
 C5x25/logs/winding125_H26_root.log	magma -n -b C5x25/winding125_H26_root.m	M5N25_H26_WINDING_DIAGNOSTIC_COMPLETE 76 [ 1 ]
 C5x25/logs/rank_J25_Qzeta5_root.log	magma -n -b C5x25/rank_J25_Qzeta5_root.m	J25_CYCLO5_RANK_SUPPORT_COMPLETE	^J25_CYCLO5_SPLIT11_ODD_ORDER 5014032203125
 C5x25/logs/audit_rank_5_25_dimensions.log	magma -n -b C5x25/audit_rank_5_25_dimensions.m	AUDIT_J25_CYCLOTOMIC_RANK_INPUTS_PASS 12 60
@@ -492,7 +492,7 @@ C5x25/logs/certificate_5_25_target25_cusp_spaces_root.log	magma -n -b C5x25/cert
 C5x25/logs/certificate_5_25_target25_good_root.log	magma -n -b C5x25/certificate_5_25_target25_good_root.m	M5N25_TARGET25_GOOD_DIAGNOSTIC_DONE tested=12 survivors=[]
 C5x25/logs/replay_M5N25_target25_root.log	python3 C5x25/replay_M5N25_target25_root.py	M5N25_TARGET25_INDEPENDENT_REPLAY_COMPLETE	^M5N25_INDEPENDENT_ELLIPTIC_SCAN_PASS 4 100 
 
-# ---- C4x20: Z/4 x Z/20 (Lemma 10.12, Proposition 10.13) ----
+# ---- C4x20: Z/4 x Z/20 (Lemma 10.11, Proposition 10.12) ----
 C4x20/logs/preflight_4_20_D4_Frob.log	magma -n -b C4x20/preflight_4_20_D4_Frob.m	M4N20_D4_FROB_DONE complete=true	^M4N20_D4_FROB_ROW 3 2 \[ 24, 108, 320, 888 \]
 C4x20/logs/preflight_4_20_D4_Aut96.log	magma -n -b C4x20/preflight_4_20_D4_Aut96.m	M4N20_D4_AUT96_DONE complete=true	^M4N20_D4_AUT96_PARTITION 4 888 12 
 C4x20/logs/sieve_4_20_D4_Aut96.log	archived: magma -b sieve_4_20_D4_Aut96.m under "timeout 360s", killed by the timeout after the pair (1,82); the remaining 110 pairs are M4N20_pair_tail_root.m (see README)	M4N20_D4_COMPLETE_PAIR 1 82 17 true
@@ -539,7 +539,7 @@ C34/logs/class_arithmetic_replay.log	python3 C34/replay_class_arithmetic.py	C34_
 C35/logs/classify_octic_35.log	magma -n -b C35/classify_octic_35.m > /dev/null	C35_OCTIC_CLASSIFICATION_DONE sextic_members=0 septic_members=0 octic_members=6 known_octic_classes=6 unknown_octic_classes=0 cusp_classification=true complete=true	unknown_octic_classes=0 cusp_classification=true complete=true
 C35/logs/class_arithmetic_replay.log	python3 C35/replay_class_arithmetic.py	C35_OCTIC_INDEPENDENT_REPLAY_DONE actual_relations=true nc_tests=78 cusp_tests=14 known_octic_classes=6 unknown=0 complete=true
 
-# ---- C39: the octic points on X_1(39); Z/78, Z/117, Z/3 x Z/39 (Proposition 11.14) ----
+# ---- C39: the octic points on X_1(39); Z/78, Z/117, Z/3 x Z/39 (Proposition 11.13) ----
 C39/logs/C4_dyadic_certificate_v2.log	magma -n -b C39/C4_dyadic_certificate_v2.m	C39_C4_DYADIC_CERTIFICATE_DONE complete=true	two_primary_order=32
 C39/logs/root_fresh_dyadic_39.log	magma -n -b C39/C4_dyadic_certificate_v2.m	C39_C4_DYADIC_CERTIFICATE_DONE complete=true	two_primary_order=32
 C39/logs/C4_independent_replay.log	python3 C39/replay_C4_arithmetic.py	C39_C4_INDEPENDENT_REPLAY_DONE actual_relations=true source_cusps=48 target_cusps=16 Aut_C2xC16_order=32 target_2primary_image=32 dyadic_injectivity=true
@@ -547,7 +547,7 @@ C39/logs/hecke_good_39.log	magma -n -b C39/hecke_good_39.m > /dev/null	C39_D8_GO
 C39/logs/root_fresh_good_stdout.log	magma -n -b C39/root_reproduce_good_39.m	C39_D8_GOOD_DONE representatives=[ 1, 5 ] nonknown_tested=5 known_representatives=1 unknown=0 complete=true	unknown=0 complete=true
 C39/logs/root_fresh_good_39.log	written by the job of C39/logs/root_fresh_good_stdout.log	C39_D8_GOOD_DONE representatives=[ 1, 5 ] nonknown_tested=5 known_representatives=1 unknown=0 complete=true	unknown=0 complete=true
 
-# ---- C40: the octic points on X_1(40); Z/80, Z/2 x Z/40 (Proposition 11.18) ----
+# ---- C40: the octic points on X_1(40); Z/80, Z/2 x Z/40 (Proposition 11.17) ----
 C40/logs/classify_octic_40_setup.log	archived: step of the interactive Magma session of the X_1(40) computation (see README): C40/classify_octic_40_setup.m, whose class-group computation completed with proof but was interrupted during the optional generator reduction	C40_D8_MODEL_READY genus=25 finite_cusp_degrees=[ 2, 4, 1, 1, 1, 4, 4, 1, 2, 1, 1, 4, 1, 2, 2, 2, 1, 4, 1, 1, 2, 4, 1, 1 ] rational_orbit_degrees=[ 4, 8, 1, 1, 1, 1, 4, 4, 1, 2, 1, 4, 2, 1, 4, 1, 4, 1, 1, 1, 1 ] JF3_order=31579088486400
 C40/logs/diagnostics/recovery_state.log	archived: step of the interactive Magma session of the X_1(40) computation (see README): C40/diagnostics/recover_proven_C40.m, loaded after the interrupt	C40_D8_RECOVERY_SETUP_DONE noncuspidal_counts=[ 0, 0, 0, 32, 72, 80, 408, 708 ]
 C40/logs/classify_octic_40_continuation_direct_RR.log	archived: step of the interactive Magma session of the X_1(40) computation (see README): C40/classify_octic_40_continuation_direct_RR.m, loaded after two abandoned continuations and interrupted during the degree-8 tests; only its cuspidal tests and its tests of degree 4 to 7 are used	C40_D8_SINGLE_CLASS_TEST degree=8 index=6/96 admitted_total_classes=0
@@ -584,7 +584,7 @@ C40/logs/fresh_sequential/classify_octic_40_setup_unflattened.log	written by the
 C40/logs/fresh_sequential/direct_RR_principal_identities.log	written by the job of C40/logs/fresh_sequential/fresh_sequential_run.log	DIRECT_RR_CLASS_IDENTITY
 C40/logs/fresh_sequential/classify_octic_40_continuation_direct_RR.log	written by the job of C40/logs/fresh_sequential/fresh_sequential_run.log	C40_OCTIC_CLASSIFICATION_DONE single_representatives=[ 4, 9, 10, 51, 96 ] single_admitted_classes=[ 0, 0, 0, 0, 0 ] quartic_pairs=128 pair_members=1 candidate_classes=1 known_octic_classes=4 unknown_noncuspidal_classes=0 unknown_cuspal_classes=0 complete=true
 
-# ---- C3x15: Z/3 x Z/15 and Z/3 x Z/30 (Lemma 5.4, Proposition 11.23) ----
+# ---- C3x15: Z/3 x Z/15 and Z/3 x Z/30 (Lemma 11.21, Proposition 11.22) ----
 C3x15/logs/realization_3_15_direct_v4_root.log	magma -n -b C3x15/realization_3_15_direct_v4_root.m	M3N15_DIRECT_FULL_TORSION_3_15_CERTIFIED
 C3x15/logs/M3N15_necessity_frobenius.log	magma -n -b C3x15/M3N15_necessity_frobenius.m	M3N15_NECESSITY_FROBENIUS_DONE	^M3N15_NECESSITY_FROBENIUS 19 247669456896 
 C3x15/logs/check_3_15_Frob_counts.log	magma -n -b C3x15/check_3_15_Frob_counts.m	M3N15_FROB_COUNTS_DONE complete=true

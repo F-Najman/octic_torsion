@@ -166,7 +166,7 @@ C77/logs/C77_fresh_rr_replay.log	python3 common/replay_rr_kernels.py C77/data/C7
 C77/logs/C77_full_control_comparison.log	python3 C77/compare_full_RR.py C77/data/C77_root_fresh_deck_kernels.m C77/data/C77_full_RR_kernels.m	{'level': 77, 'full_direct_RR_kernels': 48, 'transported_RR_kernels': 48, 'all_intrinsic_kernel_spaces_equal': True, 'actual_Cartier_matrices_equal': True, 'image_spaces_equal': True}
 C77/logs/audit77_completion.log	python3 C77/audit77_completion.py	C77_INDEPENDENT_COMPLETION_AUDIT_DONE characters=6_to_1 cusp_lifts=true C6_transport=48 projections=48 D8_ranks=1287 exceptions=0 theory=passes
 
-# ---- C57: Z/57 (Lemma 7.1, Proposition 7.3) ----
+# ---- C57: Z/57 (Lemmas 7.1, 7.2, Proposition 7.4) ----
 C57/logs/winding57_hecke2_certificate.log	magma -n -b C57/winding57_hecke2_certificate.m	OCTIC57_FINITE_IMAGE_T2_PLUS2_AND_DIAMONDS_CERTIFIED 85 [ 1 ]	^OCTIC57_POSITIVE_UPPER_T2_EXACTLY_MINUS2 \[ -2 \]
 C57/logs/winding57_hecke3_certificate.log	magma -n -b C57/winding57_hecke3_certificate.m	OCTIC57_FINITE_IMAGE_U3_PLUS1_CERTIFIED 85 [ 1 ]	^OCTIC57_POSITIVE_UPPER_U3_EXACTLY_MINUS1 \[ -1 \]
 C57/logs/cusp57_quotient.log	python3 C57/cusp57_quotient.py	C57_CUSP_QUOTIENT_AUDIT_DONE {1: 18, 9: 2, 2: 9, 18: 1} {1: 6, 3: 2, 2: 3, 6: 1} {57: 0, 1: 2, 19: 3, 3: 5} 3654
@@ -187,7 +187,7 @@ C57/logs/relative_divisors_resume_guard_20261026_v2.log	archived: process monito
 C57/logs/native57_raw_af_full_20261026.log	magma -n -b C57/native57_raw_af_full_20261026.m	C57_NATIVE37_RUN_COMPLETED	^C57_NATIVE37_DIAMOND5_A5_DONE principal=false complete=true
 C57/logs/replay_good8_completion_keys_20261026.log	magma -n -b C57/replay_good8_completion_keys_20261026.m	C57_GOOD8_COMPLETION_MODULI_REPLAY_PASS all18inputorbit=true actual6fiveisogenies=true two24outputs=true signed3pointretained=true
 
-# ---- C65: Z/65 (Lemma 7.1, Proposition 7.4) ----
+# ---- C65: Z/65 (Lemmas 7.1, 7.2, Proposition 7.5) ----
 C65/logs/winding65_hecke2_certificate.log	magma -n -b C65/winding65_hecke2_certificate.m	OCTIC65_FINITE_IMAGE_T2_PLUS1_AND_SIXTH_POWER_AND_DIAMONDS_CERTIFIED 121 [ 1 ]	^OCTIC65_POSITIVE_UPPER_T2_EXACTLY_MINUS1
 C65/logs/winding65_hecke2_certificate_root.log	magma -n -b C65/winding65_hecke2_certificate.m	OCTIC65_FINITE_IMAGE_T2_PLUS1_AND_SIXTH_POWER_AND_DIAMONDS_CERTIFIED 121 [ 1 ]	^OCTIC65_POSITIVE_UPPER_T2_EXACTLY_MINUS1
 C65/logs/winding65_hecke2_replay.log	python3 C65/verify_winding65_hecke2.py C65/data/winding65_hecke2_witness.m C65/logs/winding65_hecke2_certificate.log	{'level': 65, 'weighted_dimension': 121, 'nontrivial_character_winding_full': True, 'trivial_winding_dimension': 4, 'only_upper_positive_dimension': 1, 'Hecke2_on_complement': -1, 'exact_rational_replay': True, 'all_diamond_quotients_inherit_finite_images': True}
@@ -231,7 +231,7 @@ C2x26/logs/class_2_26_D8.log	magma -n -b C2x26/class_2_26_D8.m	OCTIC_N26_CLASS_D
 C2x26/logs/check_N26_D8_hash_coverage.log	magma -n -b C2x26/check_N26_D8_hash_coverage.m	N26_D8_HASH_COVERAGE_DONE complete=true
 C2x26/logs/replay_N26_D8.log	python3 C2x26/replay_N26_D8.py	N26_D8_INDEPENDENT_HNF_REPLAY_DONE	"survivors": 0,
 
-# ---- C2x28: Z/2 x Z/28 and Z/56 (Proposition 9.3) ----
+# ---- C2x28: Z/2 x Z/28 and Z/56 (Proposition 9.2) ----
 C2x28/logs/preflight_N28_D8_Frob.log	magma -n -b C2x28/preflight_N28_D8_Frob.m	N28_D8_INDEPENDENT_FROB_DONE [ 12, 6, 4, 0, 48, 66, 312, 606 ]
 C2x28/logs/export_N28_D8_fullaut_Hecke.log	magma -n -b C2x28/export_N28_D8_fullaut_Hecke.m	N28_D8_FULLAUT_EXPORT_DONE 49
 C2x28/logs/N28_D8_fullaut_high_Hecke_shard0.log	magma -n -b Shard:=0 C2x28/N28_D8_fullaut_high_Hecke_shard.m	N28_D8_FULLAUT_HIGH_HECKE_DONE shard=0 tested=24 remaining=1 complete=true	^N28_D8_FULLAUT_HIGH_HECKE_SURVIVORS 0 \[ 35 \]
@@ -252,7 +252,7 @@ C2x28/logs/replay_N28_D8_quotients.log	python3 C2x28/replay_N28_D8_quotients.py	
 C2x28/logs/replay_N28_D8_exact_point.log	python3 C2x28/replay_N28_D8_exact_point.py	N28_D8_EXACT_FIELD_LOCAL2_REPLAY_DONE
 C2x28/logs/replay_N28_D8_final.log	python3 C2x28/replay_N28_D8_final.py	N28_D8_COMPLETE_EXCLUSION_REPLAY_DONE
 
-# ---- C2x32: Z/2 x Z/32 and Z/64 (Proposition 9.6) ----
+# ---- C2x32: Z/2 x Z/32 and Z/64 (Proposition 9.5) ----
 C2x32/logs/preflight_2_32_Frob_v2.log	magma -n -b C2x32/preflight_2_32_Frob_v2.m	OCTIC_M2N32_FROB_DONE complete=true	^OCTIC_M2N32_FROB_COUNTS 37 \[ 16, 8, 0, 2, 0, 192, 320, 962 \]
 C2x32/logs/export_N32_D8_fullaut_Hecke.log	magma -n -b C2x32/export_N32_D8_fullaut_Hecke.m	N32_D8_FULLAUT_EXPORT_DONE 50
 C2x32/logs/N32_D8_fullaut_Hecke_shard0.log	magma -n -b Shard:=0 C2x32/N32_D8_fullaut_Hecke_shard.m	N32_D8_FULLAUT_HIGH_HECKE_DONE shard=0 tested=25 remaining=0 complete=true	^N32_D8_FULLAUT_HIGH_HECKE_SURVIVORS 0 \[\]
@@ -263,7 +263,7 @@ C2x32/logs/replay_N32_D8_fullaut_coverage.log	python3 C2x32/replay_N32_D8_fullau
 C2x32/logs/replay_N32_D8_Hecke.log	python3 C2x32/replay_N32_D8_Hecke.py	N32_D8_COMPLETE_EXCLUSION_REPLAY_DONE	"remaining_candidates": 0,
 C2x32/logs/N32_D8_degree6_cusp_corrections_v2_rerun.log	magma -n -b C2x32/N32_D8_degree6_cusp_corrections_v2.m	N32_D8_DEGREE6_CORRECTIONS_DONE []
 
-# ---- C2x36: Z/2 x Z/36 and Z/72 (Proposition 9.8) ----
+# ---- C2x36: Z/2 x Z/36 and Z/72 (Proposition 9.7) ----
 C2x36/logs/preflight_2_36_D8_Frob.log	magma -n -b C2x36/preflight_2_36_D8_Frob.m	M2N36_D8_FROB_PREFLIGHT_DONE complete=true
 C2x36/logs/enumerate_2_36_D8_direct_full3.log	magma -n -b D:=3 Limit:=0 Tag:=full3 C2x36/enumerate_2_36_D8_direct_all_degrees.m	2	^M2N36_D8_DIRECT_DONE 3 true 45 56 9 2 \[ 0, 48 \]$
 C2x36/logs/enumerate_2_36_D8_direct_full4.log	magma -n -b D:=4 Limit:=0 Tag:=full4 C2x36/enumerate_2_36_D8_direct_all_degrees.m	5	^M2N36_D8_DIRECT_DONE 4 true 165 203 32 3 \[ 0, 0, 120 \]$
@@ -289,7 +289,7 @@ C2x36/logs/filter_2_36_D8_cyclic36_fast.log	magma -n -b C2x36/filter_2_36_D8_cyc
 C2x36/logs/M2N36_cyclic36_RR_identity.log	written by the job of C2x36/logs/filter_2_36_D8_cyclic36_fast.log	DIRECT_RR_CLASS_IDENTITY
 C2x36/logs/replay_M2N36_D8_cyclic36_filters_complete.log	python3 C2x36/replay_M2N36_D8_cyclic36_filters.py complete	M2N36_D8_CYCLIC36_FILTER_REPLAY_DONE
 
-# ---- C2x30: Z/2 x Z/30 and Z/60 (Proposition 9.5) ----
+# ---- C2x30: Z/2 x Z/30 and Z/60 (Proposition 9.4) ----
 C2x30/logs/reproduction_v2_console.log	python3 C2x30/reproduce_C2x30.py C2x30/logs/certified_run_v2	C230_FRESH_REPRODUCTION_PASS
 C2x30/logs/certified_run_v2/classes256.log	written by the job of C2x30/logs/reproduction_v2_console.log	A3_D8_RR_PROBE_DONE classes=256 dimensions=[ 0, 1, 2, 3, 4 ] counts=[ 35, 116, 69, 32, 4 ] complete=true exclusion_claimed=false
 C2x30/logs/certified_run_v2/classes256_console.log	written by the job of C2x30/logs/reproduction_v2_console.log	A3_D8_RR_PROBE_DONE Associative Array with index universe Integer Ring
@@ -318,7 +318,7 @@ C2x30/logs/root_fresh_run/three_quotients_console.log	written by the job of C2x3
 C2x30/logs/root_fresh_run/class_identities.log	written by the job of C2x30/logs/root_fresh_reproduction.log	DIRECT_RR_CLASS_IDENTITY
 C2x30/logs/certified_run_v2/point_replay.log	python3 C2x30/replay_points.py C2x30/logs/certified_run_v2	C230_INDEPENDENT_FINITE_ARITHMETIC_PASS primitive_levels=18 quotient_maps=54 residue_weights=1	^C230_SOURCE_POINT_AND_FIBRE_COVERAGE_PASS pencils=5 fibres=40 candidates=18$
 
-# ---- C2x42: Z/2 x Z/42 and Z/84 (Lemmas 9.9, 9.10, Proposition 9.12) ----
+# ---- C2x42: Z/2 x Z/42 and Z/84 (Lemmas 9.8, 9.9, Proposition 9.11) ----
 C2x42/logs/preflight_2_42_D8_Frob_target.log	magma -n -b C2x42/preflight_2_42_D8_Frob_target.m	M2N42_D8_FROB_TARGET_DONE complete=true
 C2x42/logs/enumerate_2_42_D8_direct_full4.log	magma -n -b D:=4 Limit:=0 Tag:=full4 C2x42/enumerate_2_42_D8_direct_all_degrees.m	5	^M2N42_D8_DIRECT_DONE 4 true
 C2x42/logs/enumerate_2_42_D8_direct_full5.log	magma -n -b D:=5 Limit:=0 Tag:=full5 C2x42/enumerate_2_42_D8_direct_all_degrees.m	18	^M2N42_D8_DIRECT_DONE 5 true
@@ -350,7 +350,7 @@ C2x42/logs/check_C242_forget3sign_Tate.log	python3 C2x42/check_C242_forget3sign_
 C2x42/logs/replay_C242_final_coverage.log	python3 C2x42/replay_C242_final_coverage.py	C242_FINAL_COVERAGE_DONE 2405 288 41 30 28 2 0
 C2x42/logs/audit242_completion.log	python3 C2x42/audit242_completion.py --report C2x42/data/audit242_completion.json	C242_INDEPENDENT_COMPLETION_AUDIT_PASS remaining=0
 
-# ---- C48: Z/48 (Proposition 9.13) ----
+# ---- C48: Z/48 (Proposition 9.12) ----
 C48/logs/probe_source_places.log	archived: probe_source_places.m, loaded by hand into an interactive Magma session (22 Oct 2026, 03:16-04:07 UTC) that had run target_2_24_setup.m (not kept) and the earlier steps of the source enumeration; the session was interrupted twice and its memory limit raised by hand (see README)	C48_SOURCE_FUNCTION_FIELD_PLACES degree=4 number=68
 C48/logs/probe_source_places_5_7.log	archived: probe_source_places_5_7.m, loaded by hand into an interactive Magma session (22 Oct 2026, 03:16-04:07 UTC) that had run target_2_24_setup.m (not kept) and the earlier steps of the source enumeration; the session was interrupted twice and its memory limit raised by hand (see README)	C48_SOURCE_FUNCTION_FIELD_PLACES degree=7 number=10784
 C48/logs/source_octic_places.log	archived: source_octic_places.m, loaded by hand into an interactive Magma session (22 Oct 2026, 03:16-04:07 UTC) that had run target_2_24_setup.m (not kept) and the earlier steps of the source enumeration; the session was interrupted twice and its memory limit raised by hand (see README)	C48_OCTIC_ENUM_DONE count=48992 complete=true

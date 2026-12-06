@@ -426,7 +426,7 @@ C3x21/logs/replay_double_cusp_3_21_D4_dt.log	python3 C3x21/replay_double_cusp_3_
 C3x21/logs/replay_good_3_21_D4.log	python3 C3x21/replay_good_3_21_D4.py	M3N21_GOOD_D4_NEWTON_COVERAGE_REPLAY_DONE
 C3x21/logs/root_replay_3_21.log	python3 C3x21/root_replay_3_21.py	ROOT_M3N21_TWO_EXPORTS_BITPLANE_REPLAY_DONE
 
-# ---- C3x24: Z/3 x Z/24 (Proposition 10.3) ----
+# ---- C3x24: Z/3 x Z/24 (Proposition 10.2) ----
 C3x24/logs/preflight_3_24_p7.log	magma -n -b M:=3 N:=24 p:=7 C3x24/preflight_mixed.m	complete=true	^OCTIC_MIXED_PREFLIGHT_DONE 3 24 7 1 4 \[ 0, 0, 48, 456 \]
 C3x24/logs/preflight_3_24_D4_Frob.log	magma -n -b C3x24/preflight_3_24_D4_Frob.m	M3N24_D4_FROB_DONE complete=true
 C3x24/logs/preflight_3_24_D4_Aut48_Hecke.log	magma -n -b C3x24/preflight_3_24_D4_Aut48_Hecke.m	M3N24_D4_AUT48_PROBE_DONE complete=true
@@ -434,12 +434,12 @@ C3x24/logs/reference_3_24_D4_T13.log	magma -n -b C3x24/reference_3_24_D4_T13.m	M
 C3x24/logs/sieve_3_24_D4_Aut48.log	magma -n -b C3x24/sieve_3_24_D4_Aut48.m	complete=true	^M3N24_D4_FULLAUT_HECKE_DONE tested=14 remaining \[\]
 C3x24/logs/replay_M3N24_D4.log	python3 C3x24/replay_M3N24_D4.py	M3N24_D4_COMPLETE_EXCLUSION_REPLAY_DONE	"remaining": 0,
 
-# ---- C4x24: Z/4 x Z/24 (Proposition 10.3) ----
+# ---- C4x24: Z/4 x Z/24 (Proposition 10.2) ----
 C4x24/logs/control_4_24_D4_root.log	archived: C4x24/control_4_24_D4_root.m under a 900 s time limit, stopped during its Hecke reference stage; only the counts printed before are used (see README)	M4N24_ROOT_CONTROL_NEWTON_COUNTS [ 16, 24, 0, 96 ]
 C4x24/logs/sieve_4_24_D4_fullaut_root.log	magma -n -b C4x24/sieve_4_24_D4_fullaut_root.m	M4N24_ROOT_D4_FULLAUT_HECKE_DONE [* *]
 C4x24/logs/replay_4_24_D4_root.log	python3 C4x24/replay_4_24_D4_root.py	M4N24_D4_INDEPENDENT_REPLAY_COMPLETE	"all_q13_nonprincipal": true,
 
-# ---- C3x18: Z/3 x Z/18 (Proposition 10.5) ----
+# ---- C3x18: Z/3 x Z/18 (Proposition 10.4) ----
 C3x18/logs/sieve_3_18_D4_fullaut_root_v4.log	magma -n -b C3x18/sieve_3_18_D4_fullaut_root_v4.m	*] complete true	^M3N18_ROOT_AUT_SIEVE_DONE
 C3x18/logs/diagonal_3_18_D4_p7_fresh_root.log	magma -n -b C3x18/diagonal_3_18_D4_p7_fresh_root.m > /dev/null	M3N18_9MULT_DIAGONAL_INPUTS_COMPLETE_RETAINED
 C3x18/logs/diagonal_3_18_D4_9multiple_aut27_root.log	magma -n -b C3x18/diagonal_3_18_D4_9multiple_aut27_root.m > /dev/null	M3N18_9MULT_AUT27_INPUTS_COMPLETE
@@ -448,7 +448,7 @@ C3x18/logs/compare_3_18_ninemultiple_fresh_root.log	python3 C3x18/compare_3_18_n
 C3x18/logs/replay_M3N18_root.log	python3 C3x18/replay_M3N18_root.py	M3N18_COMPLETE_EXCLUSION_REPLAY_DONE
 C3x18/logs/membership_3_18_p7.log	magma -n -b C3x18/membership_3_18_p7.m > /dev/null	M3N18_P7_MEMBERSHIP_DONE
 
-# ---- C4x16: Z/4 x Z/16 (Proposition 10.6) ----
+# ---- C4x16: Z/4 x Z/16 (Proposition 10.5) ----
 C4x16/logs/class_4_16_D4_p5_probe_v3.log	magma -n -b C4x16/class_4_16_D4_p5_probe_v3.m	M4N16_D4_GLOBAL_CUSP_PROBE_DONE 20 0 0	^M4N16_D4_UNIT_SIGNATURE_COUNT 24 24
 C4x16/logs/test_M4_F9_relative_coefficient_map.log	archived: inline Magma code (magma -E) that attached the packages and fast_full_aut_hash_m4_16_relative.m and tested M4SixteenRelativeToCommon on a cubic extension of F_9 (see README)	M4_F9_RELATIVE_COEFFICIENT_MAP_TEST_DONE [ L.1^706, L.1^236 ]
 C4x16/logs/diagonal_4_16_D4_p5_p3_v2.log	magma -n -b C4x16/diagonal_4_16_D4_p5_p3.m	17	^M4N16_D4_DIAGONAL_F9_DONE 1184 153 \[ 120, 33 \]
@@ -462,7 +462,7 @@ C4x16/logs/M4N16_D4_final_RR13_root.log	magma -n -b C4x16/M4N16_D4_final_RR13.m	
 C4x16/logs/replay_M4N16_D4_diagonal.log	python3 C4x16/replay_M4N16_D4_diagonal.py	M4N16_D4_DIAGONAL_INTEGER_REPLAY_DONE
 C4x16/logs/replay_M4N16_D4_final.log	python3 C4x16/replay_M4N16_D4_final.py	M4N16_D4_COMPLETE_EXCLUSION_REPLAY_DONE	"remaining_candidates": 0,
 
-# ---- C6x12: Z/6 x Z/12 (Proposition 10.7) ----
+# ---- C6x12: Z/6 x Z/12 (Proposition 10.6) ----
 C6x12/logs/control_6_12_D4_cubics_root.log	magma -n -b C6x12/control_6_12_D4_cubics_root.m > /dev/null	M6N12_CUBIC_CONTROL_COMPLETE	^M6N12_CUBIC_GENERIC_REFERENCE 42
 C6x12/logs/diagonal_6_12_D4_root.log	magma -n -b C6x12/diagonal_6_12_D4_root.m	M6N12_D4_DIAGONAL_DONE source_places=468 patterns13=[ 76032, 18432, 7116, 10440 ] matches=24 complete=true
 C6x12/logs/lift_6_12_surviving_2multiple_v2_root.log	magma -n -b C6x12/lift_6_12_surviving_2multiple_v2_root.m > /dev/null	M6N12_GLOBAL_L8_CLASSES_COMPLETE
@@ -473,7 +473,7 @@ C6x12/logs/replay_M6N12_diagonal_lattice_root.log	python3 C6x12/replay_M6N12_dia
 C6x12/logs/replay_M6N12_ramification_equations_root.log	python3 C6x12/replay_M6N12_ramification_equations_root.py	M6N12_RAMIFICATION_EQUATIONS_INDEPENDENT_REPLAY_DONE
 C6x12/logs/cusps_6_12_p7.log	magma -n -b C6x12/cusps_6_12_p7.m	M6N12_CUSPS_F7_DONE	^CUSP_DEGREES_F7 24 \[ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2 \]$
 
-# ---- C10x10: Z/10 x Z/10 (Lemma 5.1, Proposition 10.8) ----
+# ---- C10x10: Z/10 x Z/10 (Lemma 5.1, Proposition 10.7) ----
 C10x10/logs/winding100_octic.log	magma -n -b N:=100 common/winding_probe.m	WINDING_CHARACTER_PROBE_DONE	^WINDING_FINAL N=100 genus=231 total_dimension=231 bad_orders=\[\]
 C10x10/logs/rank_full10_replay.log	python3 C10x10/rank_full10_replay.py	FULL10_RANK_CHARACTER_ARITHMETIC_REPLAY_DONE
 C10x10/logs/preflight_full10.log	magma -n -b C10x10/preflight_full10.m	FULL10_PREFLIGHT_DONE complete=false
@@ -482,7 +482,7 @@ C10x10/logs/diagonal_full10_D2_root.log	magma -n -b C10x10/diagonal_full10_D2_ro
 C10x10/logs/replay_full10_D2_root.log	python3 C10x10/replay_full10_D2_root.py	FULL10_D2_ROOT_INDEPENDENT_HNF_REPLAY_DONE	"matches": 0
 C10x10/logs/count_full10_points_root.log	magma -n -b C10x10/count_full10_points_root.m	FULL10_INDEPENDENT_MODULI_COUNTS_DONE
 
-# ---- C5x25: Z/5 x Z/25 (Proposition 10.9) ----
+# ---- C5x25: Z/5 x Z/25 (Proposition 10.8) ----
 C5x25/logs/winding125_H26_root.log	magma -n -b C5x25/winding125_H26_root.m	M5N25_H26_WINDING_DIAGNOSTIC_COMPLETE 76 [ 1 ]
 C5x25/logs/rank_J25_Qzeta5_root.log	magma -n -b C5x25/rank_J25_Qzeta5_root.m	J25_CYCLO5_RANK_SUPPORT_COMPLETE	^J25_CYCLO5_SPLIT11_ODD_ORDER 5014032203125
 C5x25/logs/audit_rank_5_25_dimensions.log	magma -n -b C5x25/audit_rank_5_25_dimensions.m	AUDIT_J25_CYCLOTOMIC_RANK_INPUTS_PASS 12 60
@@ -493,7 +493,7 @@ C5x25/logs/certificate_5_25_target25_cusp_spaces_root.log	magma -n -b C5x25/cert
 C5x25/logs/certificate_5_25_target25_good_root.log	magma -n -b C5x25/certificate_5_25_target25_good_root.m	M5N25_TARGET25_GOOD_DIAGNOSTIC_DONE tested=12 survivors=[]
 C5x25/logs/replay_M5N25_target25_root.log	python3 C5x25/replay_M5N25_target25_root.py	M5N25_TARGET25_INDEPENDENT_REPLAY_COMPLETE	^M5N25_INDEPENDENT_ELLIPTIC_SCAN_PASS 4 100 
 
-# ---- C4x20: Z/4 x Z/20 (Lemma 10.10, Proposition 10.11) ----
+# ---- C4x20: Z/4 x Z/20 (Lemma 10.9, Proposition 10.10) ----
 C4x20/logs/preflight_4_20_D4_Frob.log	magma -n -b C4x20/preflight_4_20_D4_Frob.m	M4N20_D4_FROB_DONE complete=true	^M4N20_D4_FROB_ROW 3 2 \[ 24, 108, 320, 888 \]
 C4x20/logs/preflight_4_20_D4_Aut96.log	magma -n -b C4x20/preflight_4_20_D4_Aut96.m	M4N20_D4_AUT96_DONE complete=true	^M4N20_D4_AUT96_PARTITION 4 888 12 
 C4x20/logs/sieve_4_20_D4_Aut96.log	archived: magma -b sieve_4_20_D4_Aut96.m under "timeout 360s", killed by the timeout after the pair (1,82); the remaining 110 pairs are M4N20_pair_tail_root.m (see README)	M4N20_D4_COMPLETE_PAIR 1 82 17 true

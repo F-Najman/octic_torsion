@@ -621,6 +621,7 @@ independent/logs/fields8.log	python3 independent/fields8.py	FIELDS8_DONE
 independent/logs/ranks8.log	python3 independent/ranks8.py --offline	RANKS8_DONE	^SUMMARY: \{'CONFIRMED': 192, 'CONTRADICTED': 0, 'NOT CHECKABLE': 0\}$
 independent/logs/jacorders8.log	magma -n -b independent/jacorders8.m	JACORDERS_DONE
 independent/logs/misc8.log	magma -n -b independent/misc8.m	MISC8_DONE
+independent/logs/basechange8.log	python3 independent/basechange8.py	BASECHANGE8_DONE not_base_change_from_Q(zeta3)=true classes=16
 independent/logs/orbits_x25_f16.log	magma -n -b q:=16 D:=2 Dmin:=2 M:=5 Ns:=25 independent/orbitsX1.m	ORBITS_DONE
 independent/logs/orbits_q2.log	magma -n -b q:=2 D:=8 Ns:="33,35,39,45,55,57,63,65,69,75,91" independent/orbitsX1.m	ORBITS_DONE
 independent/logs/orbits_q3.log	magma -n -b q:=3 D:=8 Ns:="34,38,40,44,46,50" independent/orbitsX1.m	ORBITS_DONE

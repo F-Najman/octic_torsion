@@ -1,0 +1,7 @@
+BASECHANGE8 E over K: torsion invariants [3, 15] ; j(E) = 1331/8 ; j(E0) = 1331/8 ; conductor(E0) = 338
+BASECHANGE8 E is the twist of E0 = 338.d2 by d: True
+BASECHANGE8 support of (d) in K (norm, exponent): [(16, -2), (169, -1), (169, -1)] ; rational primes below it: [2, 13]
+BASECHANGE8 relative discriminant of K/F (norm, exponent): [(13, 2), (13, 2)] ; disc(K) = 3^4 * 13^4
+BASECHANGE8 S = primes of F below the support of (d) or ramified in K, norms: [4, 13, 13]
+BASECHANGE8 tested 16 classes s in F^*/F^*2 (units and S-primes); those with d*s a square in K: []
+BASECHANGE8_DONE not_base_change_from_Q(zeta3)=true classes=16
